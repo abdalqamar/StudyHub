@@ -19,6 +19,7 @@
   "license": "ISC",
   "description": "A production-ready Node.js backend using Express, MongoDB, JWT authentication, file uploads, email service, and payment integration.",
   "dependencies": {
+    "@studyhub/types": "workspace:*",
     "@google/generative-ai": "^0.24.1",
     "bcrypt": "^6.0.0",
     "cloudinary": "^2.7.0",
