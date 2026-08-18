@@ -84,3 +84,5 @@ If you need to execute commands inside a specific workspace without navigating t
     ```bash
     pnpm build --filter @studyhub/api
     ```
+
+# Test Deploy
